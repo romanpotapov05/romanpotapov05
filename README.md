@@ -5,17 +5,6 @@
 
 <div>
   <ul>
-    <li>
-      <b>Stack:</b> C++17, (TypeScript + [Angular, NestJS]) - trying now
-    </li>
-    <li>
-      <b>OS:</b> Linux ZorinOS
-    </li>
-    <li>
-      <b>Tools:</b> Docker, Git
-    </li>
-    <li>
-      <b>Editors:</b> Neovim & VS Code
-    </li>
+
   </ul>
 </div>
