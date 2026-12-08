@@ -1,5 +1,20 @@
 <div>
   <h1>Hi there, I'm Roman 👋</h1>
+  <p>
+    Java Backend Development.
+  </p>
+  <p>
+    Interested in backend engineering and software architecture.
+  </p>
+</div>
+
+<div>
+  <h2>🛠️ Tech Stack</h2>
+  <strong>Backend:</strong><br>
+  Java, Spring Boot, SQL
+  <br><br>
+  <strong>Tools & Environment:</strong><br>
+  Git, Linux
 </div>
 
 <div>
