@@ -6,6 +6,11 @@
   <p>
     Interested in backend engineering and software architecture.
   </p>
+  <p>
+    <a href="https://romanpotapov05.github.io/" target="_blank">
+      Personal Portfolio
+    </a>
+  </p>
 </div>
 
 <div>
