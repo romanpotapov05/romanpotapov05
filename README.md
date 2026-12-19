@@ -1,33 +1,21 @@
-<div>
-  <h1>Hi there, I'm Roman 👋</h1>
-  <p>
-    Java Backend Development.
-  </p>
-  <p>
-    Interested in backend engineering and software architecture.
-  </p>
-  <p>
-    <a href="https://romanpotapov05.github.io/" target="_blank">
-      Personal Portfolio
-    </a>
-  </p>
-</div>
+# Hi, I'm Roman 👋
 
-<div>
-  <h2>🛠️ Tech Stack</h2>
-  <strong>Backend:</strong><br>
-  Java, Spring Boot, SQL
-  <br><br>
-  <strong>Tools & Environment:</strong><br>
-  Git, Linux
-</div>
+I build Java backends with Spring Boot and PostgreSQL. I'm especially interested in how financial systems handle conflicting updates, access permissions and audit history.
 
-<div>
-  <h2>🎓 Education</h2>
-  <p>
-    <strong>Bachelor of Engineering (Expected February 2027)</strong><br>
-    Częstochowa University of Technology, Poland<br>
-    <strong>Bachelor's Thesis:</strong> Design and implementation of an IT system supporting the internal audit process of financial procedures in an enterprise.<br>
-    <a href="https://github.com/romanpotapov05/financial-audit-system">GitHub Repository</a>
-  </p>
-</div>
+I'm studying Informatics at Częstochowa University of Technology in Poland and expect to graduate in February 2027.
+
+[Portfolio](https://romanpotapov05.github.io/) · [LinkedIn](https://www.linkedin.com/in/roman-potapov-051991391/)
+
+## Selected projects
+
+### [Financial Audit System](https://github.com/romanpotapov05/financial-audit-system) · Engineering thesis in progress
+
+Can a manager approve an audit they led? My API checks both the user's role and their relationship to the audit. It also rejects stale edits and lets reviewers trace changes to audit records.
+
+**Java 21 · Spring Boot · Spring Security · PostgreSQL · Hibernate Envers · JUnit · Mockito**
+
+### [Gemini Limits](https://github.com/romanpotapov05/gemini-limits)
+
+A Chrome and Firefox extension that shows remaining usage limits inside the Gemini chat input. It stores data locally and pauses background requests when Gemini asks it to retry later.
+
+**TypeScript · WXT · WebExtensions**
